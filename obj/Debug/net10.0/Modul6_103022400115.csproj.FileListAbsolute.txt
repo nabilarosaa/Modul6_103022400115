@@ -1,0 +1,15 @@
+D:\Modul6_103022400115\bin\Debug\net10.0\Modul6_103022400115.exe
+D:\Modul6_103022400115\bin\Debug\net10.0\Modul6_103022400115.deps.json
+D:\Modul6_103022400115\bin\Debug\net10.0\Modul6_103022400115.runtimeconfig.json
+D:\Modul6_103022400115\bin\Debug\net10.0\Modul6_103022400115.dll
+D:\Modul6_103022400115\bin\Debug\net10.0\Modul6_103022400115.pdb
+D:\Modul6_103022400115\obj\Debug\net10.0\Modul6_103022400115.GeneratedMSBuildEditorConfig.editorconfig
+D:\Modul6_103022400115\obj\Debug\net10.0\Modul6_103022400115.AssemblyInfoInputs.cache
+D:\Modul6_103022400115\obj\Debug\net10.0\Modul6_103022400115.AssemblyInfo.cs
+D:\Modul6_103022400115\obj\Debug\net10.0\Modul6_103022400115.csproj.CoreCompileInputs.cache
+D:\Modul6_103022400115\obj\Debug\net10.0\Modul6_103022400115.sourcelink.json
+D:\Modul6_103022400115\obj\Debug\net10.0\Modul6_103022400115.dll
+D:\Modul6_103022400115\obj\Debug\net10.0\refint\Modul6_103022400115.dll
+D:\Modul6_103022400115\obj\Debug\net10.0\Modul6_103022400115.pdb
+D:\Modul6_103022400115\obj\Debug\net10.0\Modul6_103022400115.genruntimeconfig.cache
+D:\Modul6_103022400115\obj\Debug\net10.0\ref\Modul6_103022400115.dll
