@@ -9,6 +9,14 @@ public class SayaMusicUser
 
     public SayaMusicUser(string Username)
     {
+        if(Username.Length > 100)
+        {
+            throw new ArgumentException("Username tidak boleh lebih dari 100");
+        }
+        if(Username == null)
+        {
+            throw new ArgumentException("Username tidak boleh kosong");
+        }
         this.Username = Username;
         Random random = new Random();
         this.id = random.Next(10000, 99999);
@@ -28,6 +36,14 @@ public class SayaMusicUser
 
     public void AddTrack(SayaMusicTrack track)
     {
+        if(track.GetPlayCount() == int.MaxValue)
+        {
+            throw new ArgumentException("Play Count melebihi batas integer");
+        }
+        if (track == null)
+        {
+            throw new ArgumentException("Track tidak boleh kosong");
+        }
         uploadedTracks.Add(track);
     }
 
@@ -35,7 +51,9 @@ public class SayaMusicUser
     {
         Console.WriteLine("User: " + Username);
 
-        for (int i = 1; i < 9; i++)
+        int max = uploadedTracks.Count > 8 ? 8 : uploadedTracks.Count;
+
+        for (int i = 1; i < max; i++)
         {
             Console.WriteLine("Track " + i + " judul: " + uploadedTracks[i]);
         }
